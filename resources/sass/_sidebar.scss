@@ -1,0 +1,31 @@
+.sidebar {
+    border-right: 1px solid #dee2e6;
+}
+
+@media screen and (max-width: 1024px) {
+    .sidebar {
+        border-right: unset;
+    }
+    .v-sheet {
+        &.v-list {
+            &.list-form {
+                display: none;
+            }
+        }
+    }
+    .list-select {
+        display: "";
+    }
+}
+@media screen and (min-width: 1025px) {
+    .v-sheet {
+        &.v-list {
+            &.list-form {
+                display: block;
+            }
+        }
+    }
+    .list-select {
+        display: none;
+    }
+}

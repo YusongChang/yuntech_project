@@ -1,0 +1,83 @@
+$footer-title: 50px;
+$footer-content: 55px;
+$footer-height: calc(#{$footer-title} + #{$footer-content});
+
+[v-cloak] {
+    display: none;
+}
+
+html,
+body {
+    height: 100%; /*外層高度100%*/
+    margin: 0;
+}
+#app {
+    background-color: $grey-lighten-1;
+}
+.outer-wrapper {
+    &.container {
+        padding: 0;
+    }
+}
+.wrapper {
+    min-height: calc(100vh - #{$footer-height}); /*外層高度100%*/
+    background-color: inherit;
+}
+.header {
+    margin-bottom: 20px;
+    background-color: $white;
+}
+.top-navbar {
+    height: 50px;
+    margin-bottom: 20px;
+    background-color: $white;
+}
+.top-navbar {
+    height: auto;
+    .navbar-toggler {
+        margin-left: auto;
+    }
+    #navbarNav {
+        .navbar-nav {
+            margin: auto auto;
+            .nav-item {
+                .nav-link {
+                    color: $black;
+                    font-size: $font-size-base;
+                }
+                &.active {
+                    font-weight: bold;
+                }
+            }
+        }
+    }
+}
+.main {
+    &.container {
+        min-height: 260px;
+        background-color: $white;
+    }
+}
+.footer {
+    height: auto;
+    .footer-title {
+        margin-bottom: 0;
+        height: $footer-title;
+    }
+    .footer-content {
+        height: $footer-content;
+        .address {
+            height: auto;
+        }
+    }
+
+    background-color: $black;
+    color: $white;
+}
+
+@media screen and (max-width: 1024px) {
+    #app,
+    .wrapper {
+        background-color: $white;
+    }
+}

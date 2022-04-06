@@ -1,0 +1,22 @@
+
+// Fonts
+@import url('https://fonts.googleapis.com/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// custom
+@import 'admin/add';
+@import 'admin/edit';
+
+@import 'layout';
+@import 'list';
+@import 'photoAlbum';
+@import 'navBar';
+@import 'sidebar';
+@import 'iframe';
+@import 'header';
+
+// Bootstrap
+@import '~bootstrap/scss/bootstrap';
+

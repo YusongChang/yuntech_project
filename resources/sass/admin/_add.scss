@@ -1,0 +1,15 @@
+#upload {
+    visibility: hidden;
+}
+.img-fluid {
+    max-width: 100%;
+}
+.img-box {
+    position: relative;
+    max-width: 100%;
+}
+.img-box-delete-btn {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
