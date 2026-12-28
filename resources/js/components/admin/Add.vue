@@ -201,7 +201,6 @@ export default {
         this.changeIdx++;
       });
       //
-      console.log(...this.formData);
     },
     imageLoader(e) {
       this.showIMG.push({
